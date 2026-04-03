@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "tipo": "Apartamento",
+    "titulo": "Apto Vista Mar — Canto do Forte",
+    "bairro": "Canto do Forte",
+    "cidade": "Praia Grande",
+    "estado": "SP",
+    "preco": 790000,
+    "quartos": 3,
+    "suites": 2,
+    "vagas": 2,
+    "metragem": 120,
+    "status": "Disponível",
+    "descricao": "Apartamento espaçoso com vista para o mar, lazer completo com piscina, churrasqueira e academia. Localização privilegiada no Canto do Forte.",
+    "fotos": [
+      "https://images.unsplash.com/photo-1600607687939-ce8a6a8f8c94?w=800&q=80",
+      "https://images.unsplash.com/photo-1600566753376-12c8ab8e1e76?w=400&q=80",
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=400&q=80"
+    ],
+    "diferenciais": "Piscina, churrasqueira, academia, campo de futebol"
+  },
+  {
+    "id": 2,
+    "tipo": "Casa",
+    "titulo": "Casa com Piscina — Mirim",
+    "bairro": "Mirim",
+    "cidade": "Praia Grande",
+    "estado": "SP",
+    "preco": 650000,
+    "quartos": 4,
+    "suites": 1,
+    "vagas": 3,
+    "metragem": 180,
+    "status": "Disponível",
+    "descricao": "Casa ampla com piscina privativa, churrasqueira e jardim. Ideal para famílias que buscam qualidade de vida próximo ao mar.",
+    "fotos": [
+      "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800&q=80",
+      "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&q=80",
+      "https://images.unsplash.com/photo-1572120360610-d971b9d7767c?w=400&q=80"
+    ],
+    "diferenciais": "Piscina privativa, churrasqueira, jardim, garagem tripla"
+  },
+  {
+    "id": 3,
+    "tipo": "Apartamento",
+    "titulo": "Studio Moderno — Tupi",
+    "bairro": "Tupi",
+    "cidade": "Praia Grande",
+    "estado": "SP",
+    "preco": 320000,
+    "quartos": 1,
+    "suites": 1,
+    "vagas": 1,
+    "metragem": 48,
+    "status": "Reservado",
+    "descricao": "Studio moderno e funcional, a 2 quadras do mar. Perfeito para investimento ou moradia com praticidade.",
+    "fotos": [
+      "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800&q=80",
+      "https://images.unsplash.com/photo-1484154218962-a197022b5858?w=400&q=80",
+      "https://images.unsplash.com/photo-1505691938895-1758d7feb511?w=400&q=80"
+    ],
+    "diferenciais": "2 quadras do mar, lazer completo, portaria 24h"
+  }
+]
